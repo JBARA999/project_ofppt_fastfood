@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة المشتريات</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css"> 
+    
+    <style>
+        /* إعدادات Sticky Footer لـ cart.html فقط */
+        html {
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        .cart-page-container {
+            flex-grow: 1; 
+        }
+
+        footer {
+            margin-top: 0 !important; 
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <h1>وجبات سريعة 🍔</h1>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="meals.html">الوجبات</a></li>
+                <li><a href="drinks.html">المشروبات</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="cart.html" class="cart-icon active">🛒</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cart-page-container">
+        <h2>🛒 سلة المشتريات</h2>
+        
+        <table id="cart-items">
+            <thead>
+                <tr>
+                    <th>الصنف</th>
+                    <th>الصورة</th> 
+                    <th>السعر (للوحدة)</th>
+                    <th>الكمية</th>
+                    <th>الإجمالي (للصنف)</th>
+                    <th>إجراء</th>
+                </tr>
+            </thead>
+            <tbody id="cart-body">
+                </tbody>
+        </table>
+
+        <div class="cart-summary">
+            <h3>الإجمالي الكلي: <span id="cart-total">0.00 ريال</span></h3>
+            <div class="cart-buttons">
+                <button class="btn" id="checkout-btn">إتمام الطلب</button>
+                <button class="btn" id="clear-cart-btn" style="background-color: #C0392B;">تفريغ السلة</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p class="copyright-text">&copy; 2026 مطعم فريق نخبة تيكوين. جميع الحقوق محفوظة.</p>
+        <br>
+        <p class="developer-credit">
+            المطور : EL MOKHTAR JBARA
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+    <script src="script.js"></script> 
+</body>
+</html>

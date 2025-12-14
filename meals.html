@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الوجبات - مطعم وجبات سريعة</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <h1>وجبات سريعة 🍔</h1>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="meals.html" class="active">الوجبات</a></li>
+                <li><a href="drinks.html">المشروبات</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="cart.html" class="cart-icon">🛒</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main class="menu-page">
+        <h2> قائمة الوجبات  </h2>
+        
+        <div class="items-grid">
+            
+            <div class="meal-card" data-id="M001">
+                <img src="https://png.pngtree.com/thumb_back/fh260/background/20240415/pngtree-hamburger-or-beef-burgers-with-cheese-and-french-fries-image_15656146.jpg" alt="هامبرغر "> 
+                <h3>هامبرغر </h3>
+                <p>لحم بقري صافي، خس، طماطم، مخلل.</p>
+                <span class="price">20.00 درهم</span>
+                <button class="btn add-to-cart-btn">أضف للسلة</button>
+            </div>
+
+            <div class="meal-card" data-id="M002">
+                <img src="https://kitchen.sayidaty.net/uploads/small/a3/a35769b885aa17d1916f18b0019dbc01_w750_h500.jpg" alt="دجاج كريسبي">
+                <h3>دجاج مقلي</h3>
+                <p>قطع دجاج مقرمشة مقلية ، تقدم مع البطاطس.</p>
+                <span class="price">25.50 درهم</span>
+                <button class="btn add-to-cart-btn">أضف للسلة</button>
+            </div>
+
+            <div class="meal-card" data-id="M003">
+                <img src="https://kitchen.sayidaty.net/uploads/small/82/8273df4f5c940f542a1926add1d4c557_w750_h500.jpg" alt="راب خضار">
+                <h3> سلطة خضار</h3>
+                <p> سلطة خضار موسمية طازجة طبيعية.</p>
+                <span class="price">8.00 دراهم</span>
+                <button class="btn add-to-cart-btn">أضف للسلة</button>
+            </div>
+            
+            <div class="meal-card" data-id="M004">
+                <img src="https://i.ytimg.com/vi/vzrEni5qv40/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCp5FMXd4r4kyH7tt4lIPveI_AfgQ" alt="ساندويتش ستيك">
+                <h3>ساندويتش  </h3>
+                <p>شرائح لحم  رفيعة مع جبنة الموزاريلا الذائبة .</p>
+                <span class="price">18.00 درهم</span>
+                <button class="btn add-to-cart-btn">أضف للسلة</button>
+            </div>
+
+            <div class="meal-card" data-id="M005">
+                <img src="https://i.ytimg.com/vi/A12cE8YWx7I/maxresdefault.jpg" alt="أصابع الموزاريلا">
+                <h3>طاكوس </h3>
+                <p>طاكوس بجبنة مقلية , مع بطاطس مقرمشة .</p>
+                <span class="price">25.80 درهم</span>
+                <button class="btn add-to-cart-btn">أضف للسلة</button>
+            </div>
+
+            <div class="meal-card" data-id="M006">
+                <img src="https://kitchen.sayidaty.net/uploads/small/de/de298921167dc40210659f6aadf48ce8_w750_h750.jpg" alt="طبق التاكو">
+                <h3>بطاطس مقلية </h3>
+                <p> قطع بطاطس مقلية مقرمشة , مع الكاتشوب.</p>
+                <span class="price">15.30 درهم</span>
+                <button class="btn add-to-cart-btn">أضف للسلة</button>
+            </div>
+
+        </div>
+    </main>
+
+     <footer>
+    <p class="copyright-text">&copy; 2026 مطعم  فريق نخبة تيكوين  . جميع الحقوق محفوظة.</p>
+    <br>
+    <p class="developer-credit">
+          المطور  :    EL MOKHTAR JBARA
+    </p>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+    <script src="script.js"></script> 
+</body>
+</html>
